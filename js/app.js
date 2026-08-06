@@ -29,7 +29,7 @@
     // (nino / nina). Los nombres y mensajes NO se publican: siguen
     // privados en la pestaña de respuestas.
     // Si la lectura falla, la barra igual funciona con los votos locales.
-    votosCsvUrl: 'https://docs.google.com/spreadsheets/d/1vEPPWJ2njtk3JBe6B5pM_qpo-es6l40D0fjrxZ5sRHU/pub?gid=0&single=true&output=csv'
+        votosCsvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1l3BZk8dOQ1vc5caMHwbHBV8_enQwsZKemo1yrINbGs5P26gMHUWsdnSDYwbKl_0bM5VtrMj38R5K/pub?gid=0&single=true&output=csv'
   };
 
   const EVENT_DATE = new Date(CONFIG.eventDateISO);
